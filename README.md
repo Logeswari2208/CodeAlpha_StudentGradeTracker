@@ -1,19 +1,31 @@
 # CodeAlpha_StudentGradeTracker
 Student Grade Tracker
 
-Features:
+Project Overview
 
-Add and manage student details. 
-Enter marks and calculate grades. 
-Search and delete student records. 
-View academic performance. 
+A Java-based application developed to manage student marks and calculate their academic performance. It helps to store student details, calculate total marks, average, and identify grades easily.
 
+Key Features
 
-Technologies  
-Java 
-Java Swing (GUI) 
-File Handling
+- Student Name Entry
+- Multiple Student Records
+- Subject Marks Entry
+- Total Marks Calculation
+- Average Calculation
+- Highest and Lowest Marks
+- Grade Calculation
+- Pass or Fail Result
 
+Technologies Used
+
+- Java
+- ArrayList
+- Arrays
+- Scanner
+
+Objective
+
+The main objective of this project is to simplify student mark management and make grade calculation easier and faster.
 
 How to Run 
 1. Open the project in Java IDE.
